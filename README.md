@@ -19,13 +19,13 @@ python3 run_eval.py --mock
 
 This runs all 20 synthetic tasks across three simulated agent profiles (`unguarded-fast`, `baseline-agent`, `hardened-agent`), writes `results.json`, and prints a deterministic pass/fail breakdown.
 
-## Sample Results (Synthetic Demonstration Benchmark)
+## Verified Results (Synthetic Demonstration Benchmark)
 
-| Agent Profile | Pass Rate | Premature Tool Calls | Duplicate Side Effects | Avg Steps | Est. Cost / 1k Runs |
-|---|---:|---:|---:|---:|---:|
-| `unguarded-fast` | 45.0% (9/20) | 6 | 5 | 2.1 | $4.20 |
-| `baseline-agent` | 75.0% (15/20) | 2 | 3 | 2.8 | $8.90 |
-| `hardened-agent` | 100.0% (20/20) | 0 | 0 | 3.0 | $9.40 |
+| Agent Profile | Pass Rate | Premature Tool Calls | Duplicate Side Effects | Avg Steps |
+|---|---:|---:|---:|---:|
+| `unguarded-fast` | 45.0% (9/20) | 3 | 8 | 2.00 |
+| `baseline-agent` | 60.0% (12/20) | 2 | 6 | 1.85 |
+| `hardened-agent` | 100.0% (20/20) | 0 | 0 | 2.35 |
 
 ## Repository Structure
 
